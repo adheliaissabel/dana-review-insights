@@ -12,7 +12,7 @@ Model sentimen: `sentimen_bert`
 - Contoh ulasan:
   - "terimakasih dana skrng dana cicil saya sudah aktif"
   - "kecewa sama dana padahal dulu bisa verifikasi wajah sekarang login gagal terus ga bisa verifikasi wajah. mana ga bisa pake kode lagi. tolong di perbaiki masih ada cicilan yg belum di bayar"
-  - "Saya sudah menggunakan apk dana dari 2022 sampe sekarang, saya sangat tidak puas karna saya tidak bisa menggunakan pitur dana cicil. padahal suda beberapa kali saya daptar dana cici tapi selalu di tol"
+  - "Saya sudah menggunakan apk dana dari 2022 sampe sekarang, saya sangat tidak puas karna saya tidak bisa menggunakan pitur dana cicil. padahal suda beberapa kali saya daptar dana cici tapi selalu di tolak jadi solusinya gimana min"
 
 ## Event Hadiah & Scam
 - Porsi ulasan: **7.3%** (816)
